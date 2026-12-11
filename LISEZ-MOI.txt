@@ -1,0 +1,11 @@
+KMA PLAY — VERSION PWA
+
+Contenu :
+- index.html : site KMA Play V3.83 préparé pour l'installation PWA
+- manifest.webmanifest : identité et paramètres de l'application
+- service-worker.js : cache des éléments légers de l'application
+- icons/ : icônes 192x192 et 512x512
+
+IMPORTANT : le site principal reste dépendant d'Internet. Le service worker met en cache le manifeste et les icônes, mais ne télécharge pas les quelque 90 Mo du site pour un usage intégral hors connexion.
+
+Publication : héberger le contenu de ce dossier à la racine du dépôt GitHub Pages.
